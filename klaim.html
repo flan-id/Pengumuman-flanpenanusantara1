@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Klaim Hadiah | FLAN PENA NUSANTARA</title>
+<style>
+:root{
+  --bg:#f4f6fb;
+  --dark:#111827;
+  --primary:#3b5bdb;
+  --accent:#fbbf24;
+  --wa:#22c55e;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family: "Segoe UI", sans-serif;}
+
+body{background:var(--bg);color:#1f2937;line-height:1.6;}
+.container{max-width:1100px;margin:auto;padding:20px;}
+
+/* HEADER */
+header{display:flex;gap:16px;align-items:center;background:#fff;padding:20px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.06);}
+header img{width:70px;}
+
+/* HERO */
+.hero{margin-top:30px;padding:35px;border-radius:22px;background:linear-gradient(135deg,#3b5bdb,#748ffc);color:#fff;}
+.hero h1{margin-top:0;}
+.btn{display:inline-block;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:600;margin:8px 6px 0 0;}
+.btn-yellow{background:var(--accent);color:#000;}
+.btn-white{background:#fff;color:#000;}
+.btn-wa{background:var(--wa);color:#fff;}
+.countdown{margin:15px 0;font-size:20px;font-weight:700;}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:30px;}
+.card{background:#fff;padding:22px;border-radius:20px;box-shadow:0 8px 22px rgba(0,0,0,.05);}
+.blue{background:#eef2ff;}
+.green{background:#ecfdf5;}
+.yellow{background:#fff7ed;}
+
+/* PACKAGE */
+.packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;}
+.package{background:#fff;border-radius:20px;padding:22px;text-align:center;border:2px dashed var(--primary);}
+.old-price{text-decoration:line-through;color:#9ca3af;}
+.price{font-size:24px;font-weight:800;color:var(--primary);margin:8px 0;}
+.package a{display:block;margin:6px 0;}
+
+/* POSTER */
+.poster{width:100%;max-width:420px;display:block;margin:15px auto;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.12);}
+
+/* FLOW */
+.flow{background:var(--dark);color:#e5e7eb;padding:20px;border-radius:16px;}
+.flow a{color:var(--accent);}
+
+/* FAQ */
+details{background:#fff;padding:16px;border-radius:14px;margin-bottom:10px;cursor:pointer;}
+
+/* FOOTER */
+footer{margin-top:40px;background:var(--dark);color:#d1d5db;padding:30px;border-radius:20px;}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HEADER -->
+<header>
+  <img src="logo.jpg" alt="Logo">
+  <div>
+    <h2>FLAN PENA NUSANTARA</h2>
+    <small>Member of PT Gilang Aksara Cendekia</small>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Selamat Datang di Website Klaim Hadiah 🎁</h1>
+  <p>Selamat! bagi Kamu yang telah dinyatakan dalam SK pemenang. Belum tahu hasilnya?</p>
+  <a href="https://docs.google.com/document/d/12PwsBY9Gm-Pg7Wa1zAlfw_3ikwj2XY40/edit?usp=drivesdk&ouid=113777936145792229860&rtpof=true&sd=true" target="_blank" class="btn btn-white">Unduh SK Juara</a>
+  <p style="margin-top:16px;"><em>Karyamu dijadikan buku? Miliki bukunya sekarang. Setiap peserta wajib membeli 1 buku sebagai bentuk dukungan literasi ✨</em></p>
+
+  <!-- POSTER -->
+  <img src="sbl.jpg" alt="Poster 1" class="poster">
+  <img src="pbl2.png" alt="Poster 2" class="poster">
+  <img src="pbl3.png" alt="Poster 3" class="poster">
+  <img src="pbl1.jpg" alt="poster 4" class="poster">
+
+  <div class="countdown" id="countdown"></div>
+  <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA" target="_blank" class="btn btn-yellow">Klaim Sekarang</a>
+</section>
+<!-- INFO BUKU -->
+<div class="grid">
+  <div class="card blue">
+    <h3>📘 Spesifikasi Buku</h3>
+    <!-- Poster -->
+    <img src="pbl1.jpg" alt="Poster Buku" style="width:100%; max-width:300px; display:block; margin:10px 0;">
+    
+    <!-- Spesifikasi -->
+    <ul>
+      <li>Kertas: Book Paper (B&W)</li>
+      <li>Ukuran: A5</li>
+      <li>35 halaman / perjilid</li>
+      <li>Soft Cover</li>
+      <li>Ber QR-CBN</li>
+    </ul>
+  </div>
+  <div class="card green">
+    <!-- Bisa ditambahkan konten lain di sini -->
+  </div>
+</div>
+    <h3>💳 Metode Pembayaran</h3>
+    <ul>
+      <li>DANA</li>
+      <li>ShopeePay</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PAKET -->
+<section class="card yellow" style="margin-top:30px">
+  <h3>📦 Paket Buku yang Tersedia</h3>
+
+  <div class="packages">
+
+    <!-- Paket A -->
+    <div class="package">
+      <h4>Paket A - Basic Writer</h4>
+      <p>Cocok buat yang mau terbit & punya bukti resmi</p>
+      <ul style="text-align:left;">
+        <li>1 pcs buku antologi</li>
+        <li>Sertifikat penulis terpilih (cetak)</li>
+        <li>Nama ada di belakang cover buku</li>
+      </ul>
+      <p><strong>Bonus:</strong> Bookmark, Stiker eksklusif</p>
+      <div class="old-price">Rp60.000</div>
+      <div class="price">Rp50.000</div>
+      <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA" class="btn btn-yellow">Beli Sekarang</a>
+      <a href="https://wa.me/6283832328009" class="btn btn-wa">Konsultasi WA</a>
+    </div>
+
+    <!-- Paket B -->
+    <div class="package">
+      <h4>Paket B - Favorite Peserta</h4>
+      <p><strong>Paling Rekomendasi!!!</strong></p>
+      <ul style="text-align:left;">
+        <li>Semua isi Paket A</li>
+        <li>Sertifikat terbit karya jadi buku dari penerbit</li>
+      </ul>
+      <p><strong>Bonus:</strong> Notebook eksklusif, Keychain & Gantungan kunci eksklusif</p>
+      <div class="old-price">Rp110.000</div>
+      <div class="price">Rp85.000</div>
+      <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA" class="btn btn-yellow">Beli Sekarang</a>
+      <a href="https://wa.me/6283832328009" class="btn btn-wa">Konsultasi WA</a>
+    </div>
+
+    <!-- Paket C -->
+    <div class="package">
+      <h4>Paket C - Prestige Writer</h4>
+      <p>Buat yang pengen kelihatan berprestasi & berkelas</p>
+      <ul style="text-align:left;">
+        <li>Semua isi Paket B</li>
+        <li>Mendali penghargaan</li>
+      </ul>
+      <p><strong>Bonus:</strong> Minigold, Bookmark & stiker eksklusif (fullset)</p>
+      <div class="old-price">Rp170.000</div>
+      <div class="price">Rp130.000</div>
+      <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA" class="btn btn-yellow">Beli Sekarang</a>
+      <a href="https://wa.me/6283832328009" class="btn btn-wa">Konsultasi WA</a>
+    </div>
+
+    <!-- Paket D -->
+    <div class="package">
+      <h4>Paket D - Grand Champion</h4>
+      <p>Paket tertinggi & paling bergengsi</p>
+      <ul style="text-align:left;">
+        <li>Semua isi Paket C</li>
+        <li>Piala eksklusif</li>
+        <li>Buku antologi (Priority Edition)</li>
+        <li>Nama ditampilkan di bagian khusus buku</li>
+      </ul>
+      <p><strong>Bonus:</strong> Gantungan kunci eksklusif & merchandise lengkap</p>
+      <div class="old-price">Rp250.000</div>
+      <div class="price">Rp200.000</div>
+      <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA" class="btn btn-yellow">Beli Sekarang</a>
+      <a href="https://wa.me/6283832328009" class="btn btn-wa">Konsultasi WA</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="card flow" style="margin-top:30px">
+  <h3>🧭 Alur Klaim Hadiah</h3>
+  <p>Klik <a href="https://wa.me/6283832328009?text=HALO%20KAK,%20SAYA%20MAU%20BELI%20BUKU%20ANTOLOGI%20NYA">Beli</a> → Isi data → Bayar → Selesai ✅</p>
+</section>
+
+<!-- FAQ -->
+<section style="margin-top:30px">
+  <h3>❓ Q & A</h3>
+ <details>
+  <summary>Kak ini aman gak sih?</summary>
+  <p>Aman dong 🤭 Kami berbadan hukum resmi, bukan jualan dadakan.</p>
+</details>
+
+<details>
+  <summary>Ini beneran dikirim gak?</summary>
+  <p>Beneran dong 😆 Semua pesanan diproses & dikirim sesuai jadwal.</p>
+</details>
+
+<details>
+  <summary>Tanggal berapa buku dikirim?</summary>
+  <p>Pengiriman dimulai tanggal 23 Februari 2026.</p>
+  <p>Khusus Paket D, dikirim lebih awal tanggal 18 Februari 2026.</p>
+</details>
+
+<details>
+  <summary>Bisa dicek legalitasnya?</summary>
+  <p>Bisa banget 🤗 Data badan hukum bisa dicek dan transparan.</p>
+</details>
+
+<details>
+  <summary>Ini PO atau ready?</summary>
+  <p>Ini sistem Pre-Order (PO), biar kualitas bukunya maksimal ✨</p>
+</details>
+
+<details>
+  <summary>PO sampai kapan?</summary>
+  <p>PO dibuka sampai kuota terpenuhi atau tanggal yang ditentukan.</p>
+</details>
+
+<details>
+  <summary>Bukunya original kan?</summary>
+  <p>Pastinya original 🔥 Bukan bajakan, bukan fotokopian.</p>
+</details>
+
+<details>
+  <summary>Cetakannya bagus gak?</summary>
+  <p>InsyaAllah premium 🤍 Dicetak rapi, jelas, dan nyaman dibaca.</p>
+</details>
+
+<details>
+  <summary>Paketnya ada apa aja?</summary>
+  <p>Tiap paket beda-beda 😆 Detail lengkap bisa cek bagian paket.</p>
+</details>
+
+<details>
+  <summary>Bisa pilih paket sendiri?</summary>
+  <p>Bisa dong 🤗 Tinggal pilih paket yang paling cocok.</p>
+</details>
+
+<details>
+  <summary>Bisa COD gak?</summary>
+  <p>Untuk saat ini belum tersedia COD ya 🙏</p>
+</details>
+
+<details>
+  <summary>Pembayarannya lewat apa aja?</summary>
+  <p>Transfer bank & e-wallet tertentu tersedia ✨</p>
+</details>
+
+<details>
+  <summary>Bisa DP dulu?</summary>
+  <p>Bisaa 😆 Ketentuan DP ada di info pemesanan.</p>
+</details>
+
+<details>
+  <summary>Kalo udah bayar tapi batal gimana?</summary>
+  <p>Mohon maaf, pembayaran yang sudah masuk tidak bisa dibatalkan 🙏</p>
+</details>
+
+<details>
+  <summary>Bisa kirim ke seluruh Indonesia?</summary>
+  <p>Bisa dong 🤍 Kami kirim ke seluruh Indonesia.</p>
+</details>
+
+<details>
+  <summary>Pakai ekspedisi apa?</summary>
+  <p>Menggunakan ekspedisi terpercaya & aman.</p>
+</details>
+
+<details>
+  <summary>Dapet resi pengiriman gak?</summary>
+  <p>Dapet dong 😆 Resi akan dikirim setelah paket dikirim.</p>
+</details>
+
+<details>
+  <summary>Kalo bukunya rusak gimana?</summary>
+  <p>Tenang 🤗 Ada solusi sesuai ketentuan yang berlaku.</p>
+</details>
+
+<details>
+  <summary>Bisa request nama di buku?</summary>
+  <p>Tergantung paket ya ✨ Cek detail paketnya.</p>
+</details>
+
+<details>
+  <summary>Ada bonus gak?</summary>
+  <p>Ada dong 😆 Bonus tergantung paket yang kamu pilih.</p>
+</details>
+
+<details>
+  <summary>Bukunya cocok buat siapa?</summary>
+  <p>Cocok buat pelajar, mahasiswa, dan umum.</p>
+</details>
+
+<details>
+  <summary>Bahasanya berat gak?</summary>
+  <p>Enggak kok 🤍 Dibuat ringan dan mudah dipahami.</p>
+</details>
+
+<details>
+  <summary>Bisa buat pemula?</summary>
+  <p>Bisa banget 🔥 Justru cocok buat yang baru mulai.</p>
+</details>
+
+<details>
+  <summary>Ada testimoni pembeli?</summary>
+  <p>Ada 🤭 Bisa cek di highlight atau halaman testimoni.</p>
+</details>
+
+<details>
+  <summary>Ini bisa buat hadiah gak?</summary>
+  <p>Bisa dong 😆 Cocok banget buat kado.</p>
+</details>
+
+<details>
+  <summary>Packaging-nya aman?</summary>
+  <p>Aman 🤍 Dikemas rapi biar sampai dengan selamat.</p>
+</details>
+
+<details>
+  <summary>Bisa order lebih dari satu buku?</summary>
+  <p>Bisaa 😆 Tinggal sesuaikan jumlah saat order.</p>
+</details>
+
+<details>
+  <summary>Kalo alamat salah gimana?</summary>
+  <p>Wajib dicek sebelum kirim ya 🙏 Kesalahan alamat di luar tanggung jawab kami.</p>
+</details>
+
+<details>
+  <summary>Ada diskon gak?</summary>
+  <p>Diskon & promo diumumin di waktu tertentu 🤭</p>
+</details>
+
+<details>
+  <summary>Ini worth it gak sih?</summary>
+  <p>InsyaAllah worth it 🔥 Banyak manfaat & isinya daging.</p>
+</details>
+
+<details>
+  <summary>Bisa tanya-tanya dulu?</summary>
+  <p>Bisaa 🤗 Langsung klik tombol konsultasi aja.</p>
+</details>
+
+<details>
+  <summary>Minat tapi masih mikir-mikir?</summary>
+  <p>Gas aja dulu 🤭 Kuota terbatas, keburu habis nanti.</p>
+</details>
+
+<details>
+  <summary>Kalo masih ragu?</summary>
+  <p>Tenang 🤍 Kami terbuka & siap jelasin semuanya.</p>
+</details>
+
+<!-- FOOTER -->
+<footer>
+  <h4>Identitas Lembaga</h4>
+  <p>
+    FLAN PENA NUSANTARA<br>
+    Member of PT Gilang Aksara Cendekia<br>
+    Alamat: Jl. Lemah Luhur RT 02 RW 01, Desa Sindangsari, Kecamatan Paseh, Kabupaten Bandung, Jawa Barat<br>
+    Kontak: 0823-9392-929<br>
+    Email: <a href="mailto:cs_gac.idn@yahoo.com">cs_gac.idn@yahoo.com</a>
+  </p>
+</footer>
+
+</div>
+
+<script>
+// Countdown
+const target = new Date("Feb 17, 2026 23:59:00").getTime();
+setInterval(()=>{
+  const now = new Date().getTime();
+  const diff = target - now;
+  if(diff<=0){document.getElementById("countdown").innerHTML="⏰ Waktu klaim telah berakhir"; return;}
+  const d=Math.floor(diff/(1000*60*60*24));
+  const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  const m=Math.floor((diff%(1000*60*60))/(1000*60));
+  const s=Math.floor((diff%(1000*60))/1000);
+  document.getElementById("countdown").innerHTML=`⏳ ${d} hari ${h} jam ${m} menit ${s} detik`;
+},1000);
+</script>
+
+</body>
+</html>
